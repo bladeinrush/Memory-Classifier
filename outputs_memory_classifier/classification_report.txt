@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+      Benign     1.0000    1.0000    1.0000     27195
+  Ransomware     0.9960    0.9959    0.9960      8861
+     Spyware     0.9963    0.9967    0.9965      8970
+      Trojan     0.9945    0.9942    0.9943      7782
+
+    accuracy                         0.9979     52808
+   macro avg     0.9967    0.9967    0.9967     52808
+weighted avg     0.9979    0.9979    0.9979     52808

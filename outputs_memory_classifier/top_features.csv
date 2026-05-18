@@ -1,0 +1,16 @@
+,importance
+handles.nevent,0.06040872890107054
+dlllist.avg_dlls_per_proc,0.05292464592992923
+svcscan.nservices,0.05259582832229612
+handles.nsection,0.05177906113961603
+handles.avg_handles_per_proc,0.04827143014336512
+handles.nhandles,0.04496488480531292
+svcscan.kernel_drivers,0.04312204518637686
+pslist.avg_handlers,0.0410557233914853
+handles.nkey,0.03985478996884731
+handles.nsemaphore,0.03855211367448596
+handles.nthread,0.03847835216664403
+handles.nfile,0.038427399414507304
+handles.nmutant,0.03525386555200726
+svcscan.shared_process_services,0.03456935241218971
+ldrmodules.not_in_load_avg,0.03438501491224018

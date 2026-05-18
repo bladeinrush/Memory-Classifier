@@ -1,0 +1,3 @@
+Carrier, T.; Victor, P.; Tekeoglu, A. and Lashkari, A. (2022). Detecting Obfuscated Malware using Memory Feature Engineering. In Proceedings of the 8th International Conference on Information Systems Security and Privacy - ICISSP, ISBN 978-989-758-553-1; ISSN 2184-4356, pages 177-188. DOI: https://doi.org/10.5220/0010908200003120 
+
+A. H. Lashkari, B. Li, T. L. Carrier and G. Kaur, "VolMemLyzer: Volatile Memory Analyzer for Malware Classification using Feature Engineering," 2021 Reconciling Data Analytics, Automation, Privacy, and Security: A Big Data Challenge (RDAAPS), Hamilton, ON, Canada, 2021, pp. 1-8, doi: https://doi.org/10.1109/RDAAPS48126.2021.9452028 

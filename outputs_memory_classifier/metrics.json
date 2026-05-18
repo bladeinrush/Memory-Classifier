@@ -1,0 +1,14 @@
+{
+  "accuracy": 0.9978980457506439,
+  "macro_precision": 0.9967112423364166,
+  "macro_recall": 0.9967025490882181,
+  "macro_f1": 0.9967068838494353,
+  "weighted_precision": 0.9978979705494645,
+  "weighted_recall": 0.9978980457506439,
+  "weighted_f1": 0.9978980004659277,
+  "oob_score": 0.8811186399765513,
+  "macro_roc_auc_ovr": 0.9997735636078506,
+  "micro_roc_auc_ovr": 0.9998729571402729,
+  "macro_average_precision": 0.9988126017951262,
+  "micro_average_precision": 0.9996539663528098
+}
